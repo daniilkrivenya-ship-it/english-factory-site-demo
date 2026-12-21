@@ -24,6 +24,22 @@ main > .hero { padding-block: clamp(18px, 2.5vw, 32px); }
 @media (max-width: 920px) { .new-year-promo .promo-link { border-radius: 26px; } }
 @media (max-width: 680px) { .new-year-promo .promo-link { border-radius: 23px; } }
 </style>
+<style id="mobile-hero-layout">
+@media (max-width: 920px) {
+  .hero-panel.hero-with-team-photo {
+    min-height: 0;
+    padding: 34px;
+  }
+  .hero-panel.hero-with-team-photo::before,
+  .hero-panel.hero-with-team-photo::after {
+    content: none;
+    background: none;
+  }
+}
+@media (max-width: 680px) {
+  .hero-panel.hero-with-team-photo { padding: 27px 22px 30px; }
+}
+</style>
 </head>
 <body id="top">
 <div aria-hidden="true" class="gear-layer">
