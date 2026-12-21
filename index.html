@@ -7,12 +7,22 @@
 <title>English Factory — онлайн-школа английского</title>
 <meta content="Онлайн-школа английского языка. Групповые и индивидуальные занятия, разговорный клуб и тест уровня." name="description"/>
 <link href="assets/css/styles.css?v=20261202-pricing" rel="stylesheet"/><link rel="icon" href="/assets/brand/favicon.png?v=20261219-brand" type="image/png"><meta content="https://school.englishfactory.ru/assets/images/logo.png?v=20261219-brand" property="og:image"/><meta content="English Factory — английский под вашу реальную цель" property="og:title"/><meta content="Групповые и индивидуальные занятия английским онлайн, разговорный клуб и тест уровня." property="og:description"/><meta content="website" property="og:type"/><link rel="stylesheet" href="/assets/brand/brand.css?v=20261219-brand"><style id="new-year-promo-styles">
-.new-year-promo { padding: clamp(18px, 2.5vw, 32px) 0 0; }
-.new-year-promo .promo-link { display:block; border:1px solid #dce5ed; border-radius:20px; overflow:hidden; background:#fff; box-shadow:0 10px 24px rgba(24,51,76,.07); }
-.new-year-promo .promo-link:focus-visible { outline:3px solid #5486b2; outline-offset:4px; }
-.new-year-promo picture, .new-year-promo img { display:block; width:100%; height:auto; }
-.new-year-promo + .hero { padding-top:clamp(18px, 2.5vw, 32px); }
-@media (max-width: 640px) { .new-year-promo .promo-link { border-radius:14px; } }
+main > .hero { padding-block: clamp(18px, 2.5vw, 32px); }
+.new-year-promo { padding: 0; }
+.new-year-promo + .pricing-section { padding-top: clamp(18px, 2.5vw, 32px); }
+.new-year-promo .promo-link {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.72);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+  background: linear-gradient(110deg, #f8e6e5, #fff 44%, #deebf8);
+}
+.new-year-promo .promo-link:focus-visible { outline: 3px solid #5486b2; outline-offset: 4px; }
+.new-year-promo picture, .new-year-promo img { display: block; width: 100%; height: auto; }
+.new-year-promo img { mix-blend-mode: multiply; filter: saturate(.83); opacity: .93; }
+@media (max-width: 920px) { .new-year-promo .promo-link { border-radius: 26px; } }
+@media (max-width: 680px) { .new-year-promo .promo-link { border-radius: 23px; } }
 </style>
 </head>
 <body id="top">
@@ -61,16 +71,6 @@
 </div>
 </header>
 <main>
-<section class="new-year-promo" aria-label="Новогоднее предложение">
-<div class="container">
-<a class="promo-link" href="#contact" aria-label="Оставить заявку на новогоднее предложение: скидка 10% на абонементы индивидуальных занятий до 31 декабря" title="Оставить заявку по акции">
-<picture>
-<source media="(max-width: 640px)" srcset="assets/images/promo/offer-grid-mobile.png" width="1000" height="600">
-<img src="assets/images/promo/offer-grid-wide.png" width="1800" height="535" fetchpriority="high" alt="Новогоднее предложение: −10% на абонементы на индивидуальные занятия, 8 630 ₽ вместо 9 590 ₽ за 4 недели. До 31 декабря.">
-</picture>
-</a>
-</div>
-</section>
 <section class="hero">
 <div class="container hero-grid">
 <div class="hero-panel hero-with-team-photo">
@@ -80,6 +80,16 @@
 <div class="hero-actions"><a class="btn btn-primary" href="#directions">Выбрать направление</a><a class="btn btn-secondary" href="https://test.englishfactory.ru/" rel="noopener" target="_blank">Пройти тест</a></div>
 <div class="microcopy">Разные направления, понятные форматы и единая стоимость группового обучения.</div>
 </div>
+</div>
+</section>
+<section class="new-year-promo" aria-label="Новогоднее предложение">
+<div class="container">
+<a class="promo-link" href="#contact" aria-label="Оставить заявку на новогоднее предложение: скидка 10% на абонементы индивидуальных занятий до 31 декабря" title="Оставить заявку по акции">
+<picture>
+<source media="(max-width: 640px)" srcset="assets/images/promo/offer-grid-mobile.png" width="1000" height="600">
+<img src="assets/images/promo/offer-grid-wide.png" width="1800" height="535" fetchpriority="high" alt="Новогоднее предложение: −10% на абонементы на индивидуальные занятия, 8 630 ₽ вместо 9 590 ₽ за 4 недели. До 31 декабря.">
+</picture>
+</a>
 </div>
 </section>
 <section class="pricing-section" id="tarify" aria-labelledby="pricing-title">
